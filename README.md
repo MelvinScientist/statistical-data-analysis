@@ -204,7 +204,7 @@ Academic Project — Statistical Data Analysis
 
 <div align="center">
 
-### 🔴 Statistical Data Analysis
-*Turning data into meaningful visual insights.*
+###  Statistical Data Analysis
+*🔴 Turning data into meaningful visual insights.*
 
 </div>
