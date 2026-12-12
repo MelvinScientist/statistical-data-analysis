@@ -2,7 +2,7 @@
 #  TEEN MENTAL HEALTH — Horas de Sono por Diagnóstico de Depressão
 #  Teste Estatístico: Mann-Whitney U (não paramétrico)
 #  Gráfico: Beeswarm Plot
-#  Autor: [O teu nome]
+#  Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
