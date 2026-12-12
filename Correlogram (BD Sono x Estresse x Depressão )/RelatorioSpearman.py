@@ -3,7 +3,7 @@
 #  Variáveis: sleep_hours, stress_level, depression_label
 #  Teste Estatístico: Correlação de Spearman
 #  Gráfico: Heatmap (Correlograma)
-#  Autor: [O teu nome]
+#  Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
