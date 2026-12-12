@@ -2,7 +2,7 @@
 #  BASILEIA — Distribuição de Temperatura Horária por Mês
 #  Teste Estatístico: Kruskal-Wallis + Dunn Post-hoc (Bonferroni)
 #  Gráfico: Ridgeline Plot
-#  Autor: [O teu nome]
+#  Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
