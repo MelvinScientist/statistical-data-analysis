@@ -20,13 +20,11 @@ This repository contains a collection of statistical data analysis and visualisa
 
 The main objective is to explore different datasets and apply statistical visualisation techniques to identify patterns, distributions, relationships and correlations between variables.
 
-Each project focuses on a specific visualisation technique and includes Python scripts, datasets, generated graphics and supporting academic reports.
+Each project focuses on a specific visualisation technique and includes Python scripts, datasets and generated graphics.
 
 The repository combines exploratory data analysis, descriptive statistics and graphical interpretation to transform raw data into meaningful insights.
 
 ## 📊 Analysis Gallery
-
-The project explores several statistical visualisation techniques applied to different datasets.
 
 | No. | Dataset / Subject | Visualisation Technique |
 |:---:|---|---|
@@ -99,8 +97,6 @@ Explores relationships between numerical variables through individual observatio
 
 ## 🛠️ Technologies & Tools
 
-The projects use the following technologies and libraries:
-
 | Technology | Purpose |
 |---|---|
 | Python | Main programming language |
@@ -117,43 +113,36 @@ The projects use the following technologies and libraries:
 statistical-data-analysis/
 │
 ├── 2D Chart (BD Estresse x Sono)/
-│   ├── Documents Apoio/
 │   ├── Python scripts
 │   ├── Datasets
 │   └── Generated plots and reports
 │
 ├── Baeswarm (BD Depressão x Sono)/
-│   ├── Documents Apoio/
 │   ├── Baeswarm.py
 │   ├── Datasets
 │   └── Generated plots and reports
 │
 ├── Boxplot (BD NBA Players)/
-│   ├── Documentos Apoio/
 │   ├── BoxPlot.py
 │   ├── all_seasons.csv
 │   └── Generated plots and reports
 │
 ├── Violin Plot (BD NBA Players)/
-│   ├── Documentos Apoio/
 │   ├── ViolinPlot.py
 │   ├── all_seasons.csv
 │   └── Generated plots and reports
 │
 ├── Circular BarPlot (BD Loja)/
-│   ├── Documentos Apoio/
 │   ├── barplot.py
 │   ├── shopping_trends.csv
 │   └── Generated plots and reports
 │
 ├── Correlogram (BD Sono x Estresse x Depressão)/
-│   ├── Documento Apoio/
 │   ├── RelatorioSpearman.py
 │   ├── Teen_Mental_Health_Dataset.csv
 │   └── Generated plots and reports
 │
 ├── Density Plot (BD Ronaldo vs Messi)/
-│   ├── Documentos Apoio/
 │   ├── DensityPlot.py
 │   ├── data.csv
 │   └── Generated plots and reports
@@ -164,7 +153,6 @@ statistical-data-analysis/
 ├── Ridgeline Plot (BD Evolução Temperatura)/
 │
 ├── Scatter Plots (BD Doente Fígado)/
-│   ├── Documento Apoio/
 │   ├── Scatterplot.py
 │   ├── liver_patient_dataset.csv
 │   └── Generated plots and reports
@@ -196,7 +184,6 @@ Each analysis may include:
 - Statistical datasets in CSV format.
 - Generated visualisations in PNG format.
 - Q-Q plots for distribution assessment.
-- Supporting documentation and reference materials.
 - Academic reports documenting the analysis and conclusions.
 
 ## 🌐 Language
