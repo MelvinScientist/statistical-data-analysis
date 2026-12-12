@@ -14,7 +14,7 @@
 
 ---
 
-## 🔴 Project Overview
+## Project Overview
 
 This repository contains a collection of statistical data analysis and visualisation projects developed as part of an academic assignment for the Statistics course at **IPLUSO — Instituto Politécnico da Lusofonia**.
 
@@ -24,7 +24,7 @@ Each project focuses on a specific visualisation technique and includes Python s
 
 The repository combines exploratory data analysis, descriptive statistics and graphical interpretation to transform raw data into meaningful insights.
 
-## 📊 Analysis Gallery
+## Analysis Gallery
 
 | No. | Dataset / Subject | Visualisation Technique |
 |:---:|---|---|
@@ -41,7 +41,7 @@ The repository combines exploratory data analysis, descriptive statistics and gr
 
 ---
 
-## 📈 Statistical Visualisation Techniques
+## Statistical Visualisation Techniques
 
 ### 1. 2D Density Chart
 **Dataset:** Stress and Sleep
@@ -95,7 +95,7 @@ Explores relationships between numerical variables through individual observatio
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 | Technology | Purpose |
 |---|---|
@@ -107,7 +107,7 @@ Explores relationships between numerical variables through individual observatio
 | SciPy | Statistical functions and analysis |
 | Git & GitHub | Version control and project management |
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 statistical-data-analysis/
@@ -162,7 +162,7 @@ statistical-data-analysis/
 
 *Note: Each analysis directory contains the corresponding project resources. The structure above is a simplified overview.*
 
-## 🎯 Skills Demonstrated
+## Skills Demonstrated
 
 - Exploratory Data Analysis (EDA)
 - Descriptive Statistics
@@ -176,7 +176,7 @@ statistical-data-analysis/
 - Python Programming
 - Technical Documentation
 
-## 📚 Project Resources
+## Project Resources
 
 Each analysis may include:
 
@@ -186,13 +186,13 @@ Each analysis may include:
 - Q-Q plots for distribution assessment.
 - Academic reports documenting the analysis and conclusions.
 
-## 🌐 Language
+## Language
 
 The original Python scripts, comments, graphical annotations and academic reports are written in **European Portuguese (PT-PT)**.
 
 This README is written in English to make the repository accessible to a wider international audience.
 
-## 👨‍💻 Author
+## Author
 
 **Melvin Pires**
 
