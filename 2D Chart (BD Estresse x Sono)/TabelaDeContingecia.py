@@ -2,7 +2,7 @@
 #  TEEN MENTAL HEALTH — Stress vs Horas de Sono
 #  Teste Estatístico: Correlação de Spearman
 #  Gráfico: KDE 2D Preenchido
-#  Autor: [O teu nome]
+#   Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
