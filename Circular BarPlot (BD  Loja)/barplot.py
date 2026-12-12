@@ -2,7 +2,7 @@
 #  SHOPPING TRENDS — Valor de Compra por Estação do Ano
 #  Teste Estatístico: Kruskal-Wallis + Post-hoc Mann-Whitney (Bonferroni)
 #  Gráfico: Gráfico Circular de Barras (Polar)
-#  Autor: [O teu nome]
+#   Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
