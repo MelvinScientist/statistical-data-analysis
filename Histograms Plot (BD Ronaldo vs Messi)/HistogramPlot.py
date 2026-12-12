@@ -2,7 +2,7 @@
 #  RONALDO vs MESSI — Distribuição de Golos por Minuto
 #  Teste Estatístico: Mann-Whitney U (não paramétrico)
 #  Gráfico: Histograma Espelhado
-#  Autor: [O teu nome]
+#  Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
