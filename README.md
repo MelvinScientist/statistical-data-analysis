@@ -24,6 +24,25 @@ A collection of statistical analysis and visualisation exercises developed with 
 | Basel temperatures | Ridgeline plot |
 | Liver patient measurements | Scatter plots |
 
+## Project Structure
+
+```text
+statistical-data-analysis/
+├── 2D Chart (BD Estresse x Sono)/
+├── Baeswarm (BD Depressão x Sono)/
+├── Boxplot (BD NBA Players)/
+├── Circular BarPlot (BD Loja)/
+├── Correlogram (BD Sono x Estresse x Depressão)/
+├── Density Plot (BD Ronaldo vs Messi)/
+├── Histograms Plot (BD Ronaldo vs Messi)/
+├── Ridgeline Plot (BD Evolução Temperatura)/
+├── Scatter Plots (BD Doente Fígado)/
+├── Violin Plot (BD NBA Players)/
+└── README.md
+```
+
+Each analysis folder can contain its Python script and the available plots and report. Keep source datasets separate unless their redistribution terms allow publication.
+
 ## Tools and Methods
 
 - Python, pandas and NumPy
