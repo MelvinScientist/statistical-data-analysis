@@ -2,7 +2,7 @@
 #  NBA DRAFT ANALYSIS — Pontos por Jogo: 1º Round vs 2º Round (n=30)
 #  Teste Estatístico: Mann-Whitney U (não paramétrico)
 #  Gráfico: Boxplot + Jitter (Strip Plot)
-#  Autor: [O teu nome]
+#   Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
