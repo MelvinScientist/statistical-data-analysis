@@ -2,7 +2,7 @@
 #  RONALDO vs MESSI — Densidade de Golos por Minuto (KDE Espelhado)
 #  Teste Estatístico: Mann-Whitney U (não paramétrico)
 #  Gráfico: Curva de Densidade KDE Espelhada
-#  Autor: [O teu nome]
+#   Autor: Melvin Pires
 # =============================================================================
 #
 #  PERSONALIZAÇÃO RÁPIDA:
